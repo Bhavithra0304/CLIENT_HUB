@@ -1,0 +1,129 @@
+.dashboard-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #f4f7fb;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #0f172a;
+}
+
+.kpi-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-bottom: 36px;
+}
+
+.kpi-cards .card {
+  background: #ffffff;      
+  border-radius: 14px;
+  padding: 22px;
+  border: 1px solid #e5e9f2;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.kpi-cards .card h4 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  background: none;          
+}
+
+.kpi-cards .card p {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #0f172a;           
+  background: none;          
+  padding: 0;
+  margin: 0;
+}
+
+.card.total { border-left: 4px solid #3b82f6; }   
+.card.recent { border-left: 4px solid #10b981; }  
+.card.active { border-left: 4px solid #f59e0b; }  
+.card.inactive { border-left: 4px solid #ef4444; }
+.role-summary {
+  margin-bottom: 36px;
+}
+
+.role-summary h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #0f172a;
+  background: none;
+}
+
+.role-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+}
+
+.role-card {
+  background: #ffffff;      
+  border-radius: 12px;
+  padding: 18px;
+  border: 1px solid #e5e9f2;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+.role-card h5 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 6px;
+  background: none;
+}
+
+.role-card p {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0f172a;
+  background: none;
+}
+
+.recent-customers {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 22px;
+  border: 1px solid #e5e9f2;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
+}
+
+.recent-customers h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.recent-customers table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.recent-customers thead {
+  background: #f1f5f9;
+}
+
+.recent-customers th,
+.recent-customers td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #e5e9f2;
+  text-align: left;
+}
+
+.recent-customers th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+}
+
+.recent-customers tbody tr:hover {
+  background-color: #f8fafc;
+}
